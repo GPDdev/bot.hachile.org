@@ -49,6 +49,7 @@ h1 em{color:#a8e5d3;font-style:normal}
 .card-actions{border-top:1px solid #ffffff1d;padding-top:18px}
 .copy-button{display:flex;width:100%;align-items:center;justify-content:space-between;gap:8px;padding:12px 14px;border:1px solid #ffffff2b;border-radius:10px;color:#f6fafc;background:#ffffff0a;cursor:pointer;font-size:12px;font-weight:700;text-align:left;transition:background .2s,border-color .2s}
 .copy-button:hover,.copy-button:focus-visible{border-color:var(--accent);background:var(--glow)}
+.group-button{margin-top:9px}
 .card-actions>a{display:inline-block;margin-top:16px;color:#aebccc;font-size:12px}
 .card-actions>a:hover,.card-actions>a:focus-visible{color:#fff}
 .card-actions>a span{margin-left:5px}
